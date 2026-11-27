@@ -11,4 +11,4 @@
 
 4. Ejecuta el instalador solo si coinciden los 64 caracteres hexadecimales de ambas sumas. La suma verifica la integridad del archivo. Obtén ambos archivos desde la release oficial.
 
-Para recuperar proyectos de un lanzador antiguo, exporta los respaldos JSON desde esa edición e impórtalos desde la biblioteca de escritorio. Conserva una copia de seguridad antes de actualizar.
+Para recuperar proyectos de un lanzador antiguo, exporta los respaldos JSON desde esa edición e impórtalos desde la biblioteca de escritorio. Al ejecutar el instalador se archiva la biblioteca anterior en `%APPDATA%\org.eduforge.studio.respaldo-N` y Studio empieza con Mis proyectos vacío. Si quieres continuar un proyecto, exporta su respaldo JSON antes de instalar e impórtalo desde la biblioteca.

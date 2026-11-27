@@ -1,7 +1,7 @@
 # Preparar y publicar una versión
 
 1. Elige la versión que identifica la compilación aprobada. Usa SemVer: MAJOR para cambios incompatibles, MINOR para funciones compatibles y PATCH para correcciones. Las candidatas pueden llevar un sufijo, como `-rc.1`. El nombre de etiqueta lleva el prefijo `v`. Alinea la etiqueta con los metadatos de Studio.
-2. Verifica el instalador en un perfil de Windows limpio y en un perfil de actualización. Comprueba la biblioteca inicial, la importación manual de un JSON ficticio y la persistencia tras reiniciar. Revisa los archivos empaquetados y sus avisos de terceros. Excluye mapas de código, credenciales, datos de prueba internos y datos de usuarios.
+2. Verifica el instalador en un perfil de Windows limpio y en un perfil de actualización. Comprueba que el instalador archive la biblioteca anterior sin modificarla, que Mis proyectos empiece vacío y que un JSON ficticio importado se conserve tras reiniciar Studio. Revisa los archivos empaquetados y sus avisos de terceros. Excluye mapas de código, credenciales, datos de prueba internos y datos de usuarios.
 3. Copia [la plantilla de notas](RELEASE_NOTES_TEMPLATE.md) fuera de la copia de trabajo y complétala con resultados reales. Actualiza el changelog. Selecciona el instalador Windows x64 aprobado y ejecuta:
 
    ```powershell
