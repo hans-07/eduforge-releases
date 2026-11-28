@@ -13,3 +13,13 @@
 5. Verifica los archivos del borrador en GitHub y confirma la autorización para publicarlo. Publica desde la interfaz de GitHub. La página oficial leerá las versiones públicas por la API de Releases.
 
 Registra un incremento de versión para corregir un instalador que ya esté publicado. Conserva el instalador y su suma originales como referencia.
+
+## Beta de Windows 0.4.0
+
+Usa `v0.4.0` para mantener la versión exacta del instalador ya compilado. Añade `--prerelease` al preparar esta beta. Al crear el borrador, la opción conserva la etiqueta y marca la entrada como pre-release. Comprueba primero que esa etiqueta no esté asociada a otra compilación publicada.
+
+```powershell
+python scripts/release.py v0.4.0 $RutaInstalador BETA-0.4.0.md --prerelease
+```
+
+La web de descargas comprueba la etiqueta, el estado público de pre-release y la presencia de los dos archivos oficiales antes de ofrecer la descarga directa.

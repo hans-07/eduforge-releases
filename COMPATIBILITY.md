@@ -1,5 +1,5 @@
 # Compatibilidad
 
-La edición de escritorio se prepara para Windows de 64 bits (x64) y usa Microsoft Edge WebView2. La documentación de construcción describe un instalador que incluye el runtime para instalar sin conexión.
+La beta 0.4.0 se distribuye para Windows x64 como instalador NSIS y usa Microsoft Edge WebView2. El paquete incluye el cargador de WebView2. La prueba de instalación se realizó en un equipo que ya tenía WebView2 disponible.
 
-La compatibilidad comprobada, los requisitos mínimos y los límites de cada compilación se registrarán en sus notas de versión tras verificar el instalador. Consulta las notas antes de instalar.
+Los requisitos mínimos de memoria y almacenamiento están pendientes de verificación. Consulta las [notas de la beta](BETA-0.4.0.md) para ver el alcance de las pruebas.

@@ -32,6 +32,8 @@ def main():
     parser.add_argument("tag")
     parser.add_argument("installer", type=Path)
     parser.add_argument("notes", type=Path)
+    parser.add_argument("--prerelease", action="store_true",
+                        help="Marca el borrador como pre-release aunque la etiqueta use la versión exacta del instalador.")
     parser.add_argument("--upload-draft", action="store_true")
     args = parser.parse_args()
     if not TAG.fullmatch(args.tag):
@@ -71,10 +73,10 @@ def main():
         command = [
             gh, "release", "create", args.tag, str(output / artifact.name),
             str(output / checksum.name), "--repo", REPOSITORY, "--draft",
-            "--verify-tag", "--title", f"EduForge Studio {args.tag}",
+            "--verify-tag", "--title", f"EduForge Studio {args.tag}" + (" Beta" if args.prerelease else ""),
             "--notes-file", str(output / "RELEASE_NOTES.md"),
         ]
-        if "-" in args.tag:
+        if args.prerelease or "-" in args.tag:
             command.append("--prerelease")
         return subprocess.run(command, check=False).returncode
     return 0

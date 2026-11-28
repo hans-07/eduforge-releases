@@ -1,8 +1,8 @@
 # Registro de cambios
 
-## Sin publicar
+## 0.4.0 Beta · preparada
 
-- Preparación del canal oficial de distribución.
-- Corrección prevista para escritorio: el instalador archiva la biblioteca SQLite anterior y deja Mis proyectos vacío. La recuperación de proyectos antiguos se realiza mediante importación de JSON.
+- El inspector muestra los cuatro botones de Orden de capas con el mismo alto.
+- El instalador archiva la biblioteca SQLite anterior y deja vacía la biblioteca activa al reinstalar. Puedes volver a abrir los proyectos que hayas guardado como archivos `.eduforge`.
 
-Las versiones se registrarán aquí al publicarse, con su enlace, fecha y cambios verificados.
+Consulta las [notas de la beta](BETA-0.4.0.md).
