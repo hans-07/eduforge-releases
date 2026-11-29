@@ -1,8 +1,7 @@
 *
 !/.gitignore
+!/.gitattributes
 !/*.md
 !/.github/
 !/.github/ISSUE_TEMPLATE/
 !/.github/ISSUE_TEMPLATE/*.md
-!/scripts/
-!/scripts/release.py

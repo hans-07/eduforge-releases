@@ -1,6 +1,6 @@
 # EduForge Studio 0.4.0 Beta
 
-Versión preliminar del editor para Windows x64, distribuida como instalador NSIS.
+Versión preliminar del editor para Windows x64, publicada el 28 de noviembre de 2026 como [pre-release en GitHub](https://github.com/hans-07/eduforge-releases/releases/tag/v0.4.0).
 
 ## Cambios
 
@@ -20,4 +20,4 @@ Consulta la [guía de instalación](https://github.com/hans-07/eduforge-releases
 
 El 28 de noviembre de 2026 se comprobó el SHA-256 y se ejecutaron una instalación limpia y una reinstalación en un perfil aislado de Windows x64. La instalación limpia dejó vacía la biblioteca. La reinstalación archivó la base SQLite ficticia y sus archivos auxiliares byte por byte y conservó un respaldo anterior. Se comprobó que el ejecutable instalado y el cargador de WebView2 coincidían con los archivos compilados.
 
-La prueba del instalador no incluyó abrir el editor instalado ni actualizar desde una versión anterior diferente. El consumo de RAM está pendiente de medición.
+En una prueba posterior se observó la apertura de la ventana del editor instalado. WebView2 falló en el perfil aislado y la prueba funcional quedó incompleta. La actualización desde una versión anterior diferente y el consumo de RAM siguen pendientes de verificación.

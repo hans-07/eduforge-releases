@@ -1,6 +1,6 @@
 # Instalación en Windows
 
-1. Abre [GitHub Releases](https://github.com/hans-07/eduforge-releases/releases) y busca EduForge Studio 0.4.0 Beta, etiquetada `v0.4.0` y marcada como **Pre-release**, cuando esté disponible. Lee las notas.
+1. Abre [EduForge Studio 0.4.0 Beta](https://github.com/hans-07/eduforge-releases/releases/tag/v0.4.0) y lee las notas. El instalador y su suma figuran en **Assets**.
 2. Descarga el instalador para Windows x64 y el archivo contiguo terminado en `.exe.sha256`.
 3. En PowerShell, desde la carpeta de descarga, calcula la suma del instalador y lee la publicada. Reemplaza los nombres de ejemplo por los archivos descargados.
 
